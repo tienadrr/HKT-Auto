@@ -1,9 +1,11 @@
 // ==UserScript==
 // @name         HKT Auto v1 Enhanced (haykiemtien.top only)
 // @namespace    hkt.auto
-// @version      1
+// @version      1.0.1
 // @description  HKT Auto v1 with sharper HD animated video avatar.
 // @match        https://haykiemtien.top/dashboard.php*
+// @updateURL    https://raw.githubusercontent.com/tienadrr/HKT-Auto/refs/heads/main/HKT_Auto_Tampermonkey_v1_HD_Avatar.user.js
+// @downloadURL  https://raw.githubusercontent.com/tienadrr/HKT-Auto/refs/heads/main/HKT_Auto_Tampermonkey_v1_HD_Avatar.user.js
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
@@ -150,20 +152,20 @@
     -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3.5px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 3.5px),#000 calc(100% - 3px))}
   .badge{
   position:absolute;
-  right:-6px;
-  top:-6px;
-  min-width:20px;
-  height:20px;
-  padding:0 5px;
-  border-radius:999px;
+  right:4px;
+  top:4px;
+  min-width:18px;
+  height:18px;
+  padding:0 4px;
+  border-radius:50%;
   display:grid;
   place-items:center;
-  font-size:11px;
+  font-size:10px;
   font-weight:800;
   color:#fff;
-  background:linear-gradient(135deg,#7dd3fc,#0ea5e9 58%,#2563eb);
-  border:2px solid #fff;
-  box-shadow:0 2px 7px rgba(14,165,233,.45);
+  background:linear-gradient(135deg,#7dd3fc 0%,#38bdf8 55%,#0284c7 100%);
+  border:1.5px solid rgba(255,255,255,.96);
+  box-shadow:0 1px 4px rgba(2,132,199,.25);
 }
   
   .plane{position:fixed;left:0;top:0;width:42px;height:42px;z-index:2147483003;display:none;pointer-events:none;will-change:transform,opacity;filter:drop-shadow(0 3px 8px rgba(48,73,150,.34))}
