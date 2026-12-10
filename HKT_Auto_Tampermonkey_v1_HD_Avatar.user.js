@@ -148,7 +148,23 @@
   @keyframes avatarSweep{0%,58%{transform:translateX(-145%) rotate(18deg)}82%,100%{transform:translateX(145%) rotate(18deg)}}
   .ring{position:absolute;inset:-8px;border-radius:50%;pointer-events:none;background:conic-gradient(#10b981 calc(var(--pct,0)*1%),rgba(255,255,255,.55) 0);
     -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3.5px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 3.5px),#000 calc(100% - 3px))}
-  .badge{position:absolute;right:-6px;top:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;display:grid;place-items:center;font-size:11px;font-weight:800;color:#fff;background:linear-gradient(135deg,#fb7185,#e11d48);border:2px solid #fff;box-shadow:0 2px 6px rgba(225,29,72,.45)}
+  .badge{
+  position:absolute;
+  right:-6px;
+  top:-6px;
+  min-width:20px;
+  height:20px;
+  padding:0 5px;
+  border-radius:999px;
+  display:grid;
+  place-items:center;
+  font-size:11px;
+  font-weight:800;
+  color:#fff;
+  background:linear-gradient(135deg,#7dd3fc,#0ea5e9 58%,#2563eb);
+  border:2px solid #fff;
+  box-shadow:0 2px 7px rgba(14,165,233,.45);
+}
   
   .plane{position:fixed;left:0;top:0;width:42px;height:42px;z-index:2147483003;display:none;pointer-events:none;will-change:transform,opacity;filter:drop-shadow(0 3px 8px rgba(48,73,150,.34))}
   .plane svg{display:block;width:100%;height:100%}
